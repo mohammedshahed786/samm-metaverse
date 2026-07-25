@@ -4,6 +4,11 @@ A modern Django-based Internship Recruitment Portal developed as part of the **S
 
 ---
 
+## Project Documentation
+
+- README.md – Setup and installation instructions
+- DATABASE_SCHEMA.md – Database schema and table definitions
+
 ## 📌 Project Overview
 
 The portal provides a seamless recruitment workflow for both applicants and recruiters.
