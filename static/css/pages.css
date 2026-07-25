@@ -1,0 +1,405 @@
+/* ================= NAVBAR ================= */
+
+/* ================= NAVBAR ================= */
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+
+    height:90px;
+
+    background:rgba(255,255,255,.82);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(255,255,255,.35);
+
+    transition:.35s;
+
+}
+
+.navbar-brand{
+
+    font-size:1.8rem;
+
+    font-weight:800;
+
+}
+
+.navbar-nav{
+
+    gap:8px;
+
+}
+
+.nav-link{
+
+    position:relative;
+
+    color:#475569;
+
+    font-weight:500;
+
+    padding:.75rem 1rem !important;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:#2563eb;
+
+}
+
+.nav-link.active{
+
+    color:#2563eb !important;
+
+    font-weight:700;
+
+}
+
+.nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:2px;
+
+    width:0;
+
+    height:3px;
+
+    background:linear-gradient(90deg,#2563eb,#7c3aed);
+
+    border-radius:20px;
+
+    transform:translateX(-50%);
+
+    transition:.3s;
+
+}
+
+.nav-link:hover::after,
+.nav-link.active::after{
+
+    width:70%;
+
+}
+
+.navbar .btn{
+
+    padding:12px 26px;
+
+    border-radius:50px;
+
+}
+
+/* ================= HERO ================= */
+
+.page-header{
+    position:relative;
+    overflow:hidden;
+    background:linear-gradient(180deg,#ffffff,#f8fbff);
+}
+
+.page-header::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:600px;
+    height:600px;
+
+    border-radius:50%;
+
+    background:rgba(37,99,235,.08);
+
+    top:-250px;
+    right:-180px;
+
+    filter:blur(60px);
+
+}
+
+.page-header::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+    height:500px;
+
+    border-radius:50%;
+
+    background:rgba(124,58,237,.08);
+
+    bottom:-250px;
+    left:-150px;
+
+    filter:blur(70px);
+
+}
+
+.page-header .container{
+
+    position:relative;
+    z-index:10;
+
+}
+
+footer{
+
+    background:#0f172a!important;
+
+}
+
+footer h3,
+footer h5{
+
+    color:white;
+
+}
+
+footer p{
+
+    color:#cbd5e1;
+
+}
+
+footer a{
+
+    color:#cbd5e1;
+
+    transition:.3s;
+
+}
+
+footer a:hover{
+
+    color:white;
+
+    padding-left:6px;
+
+}
+
+/* ================= HERO ================= */
+
+.hero-section{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:60px 0;
+
+}
+
+.hero-title{
+
+    font-size:clamp(3rem,7vw,5rem);
+
+    font-weight:800;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+}
+
+.hero-description{
+
+    font-size:1.15rem;
+
+    color:#64748b;
+
+    max-width:600px;
+
+}
+
+.hero-badge{
+
+    display:inline-block;
+
+    padding:12px 22px;
+
+    border-radius:50px;
+
+    background:#eef4ff;
+
+    color:#2563eb;
+
+    font-weight:600;
+
+}
+
+.hero-image{
+
+    border-radius:30px;
+
+    box-shadow:
+
+        0 20px 80px rgba(37,99,235,.20);
+
+}
+
+.hero-stats{
+
+    display:flex;
+
+    gap:50px;
+
+}
+
+.hero-stats h2{
+
+    font-weight:800;
+
+    margin-bottom:4px;
+
+}
+
+.hero-stats p{
+
+    color:#64748b;
+
+}
+
+#progress-bar{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+height:4px;
+
+width:0;
+
+z-index:99999;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+#2563eb,
+
+#7c3aed
+
+);
+
+}
+
+.hero-stats{
+
+    display:flex;
+
+    gap:60px;
+
+    margin-top:60px;
+
+}
+
+.stat-item h2{
+
+    font-size:2.4rem;
+
+    font-weight:800;
+
+    color:#2563eb;
+
+    margin-bottom:5px;
+
+}
+
+.stat-item span{
+
+    color:#64748b;
+
+    font-size:.95rem;
+
+}
+
+.hidden{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:
+
+        opacity .8s ease,
+
+        transform .8s ease;
+
+}
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* ================= ACTIVE NAVBAR ================= */
+
+.nav-link{
+
+    position:relative;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.nav-link.active{
+
+    color:#2563eb !important;
+
+    font-weight:700;
+
+}
+
+.nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:-6px;
+
+    width:0;
+
+    height:3px;
+
+    border-radius:20px;
+
+    background:linear-gradient(90deg,#2563eb,#7c3aed);
+
+    transition:.3s;
+
+    transform:translateX(-50%);
+
+}
+
+.nav-link:hover::after,
+.nav-link.active::after{
+
+    width:70%;
+
+}

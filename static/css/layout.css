@@ -1,0 +1,38 @@
+.section-title{
+
+    font-size:clamp(2.2rem,5vw,3.5rem);
+
+    font-weight:800;
+
+    letter-spacing:-1px;
+
+    margin-bottom:18px;
+
+}
+
+.section-subtitle{
+
+    color:#64748b;
+
+    font-size:1.1rem;
+
+    max-width:720px;
+
+    margin:auto;
+
+}
+
+.page-header{
+
+    padding:140px 0 70px;
+    text-align:center;
+}
+
+.gradient-text{
+
+    background:linear-gradient(90deg,#2563eb,#7c3aed);
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+}
